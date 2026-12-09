@@ -28,7 +28,7 @@ ENV HF_TOKEN=""
 # Install all global dependencies
 RUN apt-get update && \
     apt-get install -y --no-install-recommends cargo rustc curl ca-certificates netcat-openbsd make python3-pip ffmpeg zip git gettext-base && \
-    cargo install --root /usr --git https://codeberg.org/proycon/clam --branch clam-4.0
+    cargo install --root /usr clam-server
 
 # Add the sources of this webservice
 COPY . /var/webservice
